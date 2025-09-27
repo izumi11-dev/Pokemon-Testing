@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon</title>
+
+    <!-- Animate CSS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Search Dropdown Styling */
+        .search-dropdown {
+            max-width: 250px;
+            position: relative;
+        }
+        #searchResults {
+            max-height: 200px;
+            overflow-y: auto;
+            background: white;
+            border: 1px solid #ddd;
+            margin-top: 2px;
+            display: none;
+            position: absolute;
+            width: 100%;
+            z-index: 1000;
+        }
+        #searchResults li:hover {
+            background-color: #f1f1f1;
+        }
+        .contact-section {
+            background: #f9f9f9;
+            padding: 50px 0;
+        }
+        .contact-form input, .contact-form textarea {
+            margin-bottom: 15px;
+        }
+        .social-icons a {
+            font-size: 20px;
+            margin-right: 10px;
+            color: #333;
+        }
+        .social-icons a:hover {
+            color: #ffcc00;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Nav Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Pokemon</a>
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <!-- Menu Links -->
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Movies</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Series</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+            </ul>
+
+            <!-- Search Form -->
+            <div class="search-dropdown ms-lg-4">
+                <input id="searchInput" class="form-control" type="search" placeholder="Search Pokémon" aria-label="Search">
+                <ul id="searchResults" class="list-group"></ul>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section container-fluid p-0">
+    <div class="position-relative h-100">
+        <img src="pokemon-va6139eg5csznzmw.jpg" alt="Hero Image" class="hero-img">
+        <div class="position-absolute top-50 start-50 translate-middle text-center px-3 hero-content animate__animated animate__fadeInLeft">
+            <h1 class="fw-bold display-5">Explore the World of Pokémon<br>Movies & Series</h1>
+            <div class="d-flex flex-wrap justify-content-center mt-4 gap-3">
+                <button class="btn btn-warning">Watch Now <i class="fa-solid fa-play ms-2"></i></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Movies Section -->
+<section class="movies-section">
+    <div class="container">
+        <div class="section-header d-flex justify-content-between align-items-center">
+            <h2>Movies</h2>
+            <a href="#">See More</a>
+        </div>
+        <div class="row g-4">
+            <!-- Movie Cards -->
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="movie-card">
+                    <img src="pokemon-va6139eg5csznzmw.jpg" alt="Movie">
+                    <div class="card-overlay">
+                        <h5>Pokémon Movie 1</h5>
+                        <p>Ash and Pikachu start their legendary adventure.</p>
+                        <a href="#">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="movie-card">
+                    <img src="pokemon-va6139eg5csznzmw.jpg" alt="Movie">
+                    <div class="card-overlay">
+                        <h5>Pokémon Movie 2</h5>
+                        <p>A thrilling battle featuring legendary Pokémon.</p>
+                        <a href="#">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="movie-card">
+                    <img src="pokemon-va6139eg5csznzmw.jpg" alt="Movie">
+                    <div class="card-overlay">
+                        <h5>Pokémon Movie 3</h5>
+                        <p>The bond between trainers and Pokémon is tested.</p>
+                        <a href="#">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="movie-card">
+                    <img src="pokemon-va6139eg5csznzmw.jpg" alt="Movie">
+                    <div class="card-overlay">
+                        <h5>Pokémon Movie 4</h5>
+                        <p>A new region, new Pokémon, and new adventures await.</p>
+                        <a href="#">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Series Section -->
+<section class="series-section mt-5">
+    <div class="container">
+        <div class="section-header d-flex justify-content-between align-items-center">
+            <h2>Series</h2>
+            <a href="#">See More</a>
+        </div>
+        <div class="row g-4">
+            <!-- Series Cards -->
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="series-card">
+                    <img src="pokemon-va6139eg5csznzmw.jpg" alt="Series">
+                    <div class="card-overlay">
+                        <h5>Pokémon Series 1</h5>
+                        <p>Follow Ash and friends across new regions.</p>
+                        <a href="#">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="series-card">
+                    <img src="pokemon-va6139eg5csznzmw.jpg" alt="Series">
+                    <div class="card-overlay">
+                        <h5>Pokémon Series 2</h5>
+                        <p>Exciting adventures with new Pokémon companions.</p>
+                        <a href="#">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="series-card">
+                    <img src="pokemon-va6139eg5csznzmw.jpg" alt="Series">
+                    <div class="card-overlay">
+                        <h5>Pokémon Series 3</h5>
+                        <p>A journey of friendship and epic battles.</p>
+                        <a href="#">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="series-card">
+                    <img src="pokemon-va6139eg5csznzmw.jpg" alt="Series">
+                    <div class="card-overlay">
+                        <h5>Pokémon Series 4</h5>
+                        <p>The ultimate showdown for Pokémon glory.</p>
+                        <a href="#">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Contact Section -->
+<section class="contact-section bg-dark text-white py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Contact Us</h2>
+            <p>Have a question? We'd love to hear from you! Fill out the form below or connect with us on social media.</p>
+        </div>
+        <div class="row justify-content-center">
+            <!-- Contact Form -->
+            <div class="col-lg-6">
+                <div class="card p-4 shadow-lg bg-dark text-white rounded">
+                    <form class="contact-form form-control">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-warning w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-lg-4 mt-4 mt-lg-0">
+                <div class="text-center">
+                    <h4 class="fw-bold mb-3">Connect with Us</h4>
+                    <p>Follow us on social media to keep updated!</p>
+                    <div class="social-icons d-flex justify-content-center gap-3">
+                        <a href="#" target="_blank" class="text-white fs-4"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank" class="text-white fs-4"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank" class="text-white fs-4"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" class="text-white fs-4"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="bg-dark text-white pt-4">
+    <div class="container text-center">
+        &copy; 2025 Pokémon. All Rights Reserved.
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Search Dropdown JS -->
+<script>
+    const searchInput = document.getElementById("searchInput");
+    const searchResults = document.getElementById("searchResults");
+
+    const pokemonList = [
+        "Pikachu", "Bulbasaur", "Charmander", "Squirtle", "Eevee",
+        "Jigglypuff", "Meowth", "Snorlax", "Mewtwo", "Gengar"
+    ];
+
+    searchInput.addEventListener("input", function () {
+        const query = this.value.toLowerCase();
+        searchResults.innerHTML = "";
+
+        if (query) {
+            const matches = pokemonList.filter(pokemon =>
+                pokemon.toLowerCase().includes(query)
+            );
+
+            if (matches.length > 0) {
+                matches.forEach(match => {
+                    const li = document.createElement("li");
+                    li.classList.add("list-group-item", "list-group-item-action");
+                    li.textContent = match;
+                    li.style.cursor = "pointer";
+
+                    li.addEventListener("click", function () {
+                        searchInput.value = match;
+                        searchResults.style.display = "none";
+                    });
+
+                    searchResults.appendChild(li);
+                });
+                searchResults.style.display = "block";
+            } else {
+                searchResults.style.display = "none";
+            }
+        } else {
+            searchResults.style.display = "none";
+        }
+    });
+
+    document.addEventListener("click", function (e) {
+        if (!searchInput.contains(e.target)) {
+            searchResults.style.display = "none";
+        }
+    });
+</script>
+
+</body>
+</html>
